@@ -79,22 +79,26 @@ class UIController {
             return;
         }
         
+        // Values are user input restored from localStorage, so escape before using innerHTML
+        const escapeHTML = (value) => String(value).replace(/[&<>"']/g,
+            c => `&#${c.charCodeAt(0)};`);
+
         apis.forEach(api => {
             const card = document.createElement('div');
             card.className = 'api-card';
             card.innerHTML = `
                 <div class="api-card-header">
-                    <div class="api-name">${api.name}</div>
+                    <div class="api-name">${escapeHTML(api.name)}</div>
                     <div class="api-status status-${api.status}">${api.status.charAt(0).toUpperCase() + api.status.slice(1)}</div>
                 </div>
                 <div class="api-card-body">
                     <div class="api-detail">
                         <div class="api-detail-label">Website:</div>
-                        <div>${api.url}</div>
+                        <div>${escapeHTML(api.url)}</div>
                     </div>
                     <div class="api-detail">
                         <div class="api-detail-label">Key:</div>
-                        <div>••••••••${api.key.slice(-4)}</div>
+                        <div>••••••••${escapeHTML(api.key.slice(-4))}</div>
                     </div>
                     <div class="api-detail">
                         <div class="api-detail-label">Last Used:</div>
