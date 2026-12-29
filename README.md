@@ -1,5 +1,7 @@
 # Intent Bridge dashboard mock-up
 
+![The mock dashboard with three sample APIs](docs/site.jpg)
+
 A static front-end mock-up of an API management dashboard.
 
 **Status: UI prototype with no backend.** It shows sample data, "test" results are random, the monthly call count
