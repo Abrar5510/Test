@@ -16,4 +16,4 @@ Open `Index.html` in a browser.
 | `Config.js` | Settings (the backend URL is a placeholder and unused) |
 | `api-service.js` | Mock data and `localStorage` persistence |
 | `ui-controller.js`, `app.js` | Rendering and start-up |
-| `html` | A later single-file draft with a DeepSeek settings panel; rename a copy to `.html` to open it (untested) |
+| `deepseek-draft.html` | A later single-file draft with a DeepSeek settings panel (untested) |

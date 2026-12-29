@@ -56,8 +56,8 @@ class UIController {
         } catch (error) {
             this.showToast('Error loading APIs: ' + error.message, 'error');
         } finally {
-            // Hide loading spinner
-            document.getElementById('loading-spinner').style.display = 'none';
+            // renderAPIs() already clears it on success
+            document.getElementById('loading-spinner')?.remove();
         }
     }
     
